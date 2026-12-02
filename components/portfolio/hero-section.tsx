@@ -27,15 +27,10 @@ export function HeroSection() {
         UW MSDS &rsquo;27 | RA @ Roy Lab
       </p>
 
-      <p className="mt-6 mb-4">
-        hi! I build deep learning models for neuroimaging. At the Roy Lab I work on
-        segmentation and classification of structural brain MRI, measuring heterogeneity
-        at the patient level.
-      </p>
-
-      <p className="mb-6">
-        I also build machine learning services end-to-end across a range of domains, from
-        raw data to something deployed.
+      <p className="mt-6 mb-6">
+        hi! I&apos;m a data scientist and ML engineer who builds machine learning products
+        end-to-end, from raw data to deployment, with hands-on experience in deep learning,
+        LLM applications, and data pipelines.
       </p>
 
       <ul>

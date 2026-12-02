@@ -10,20 +10,26 @@ const experience: Experience[] = [
   {
     role: "student fellow",
     org: "databricks",
-    period: "may 2026 – present",
+    period: "may 2026 - present",
     note: "1 of 39 selected from 5,000+ applicants",
     link: "https://www.databricks.com/blog/announcing-databricks-student-fellows",
   },
   {
+    role: "ai engineering intern",
+    org: "seal, university of washington",
+    period: "sep 2026 - nov 2026",
+    note: "ml exploration and documentation standards for a seattle free-food event data pipeline",
+  },
+  {
     role: "research assistant",
     org: "roy lab, university of washington",
-    period: "oct 2025 – present",
+    period: "oct 2025 - nov 2026",
     note: "improving segmentation and classification performance with deep learning on neuroimaging",
   },
   {
     role: "research intern",
     org: "snu vldb lab, seoul national university",
-    period: "jun 2024 – sep 2024",
+    period: "jun 2024 - sep 2024",
     note: "training-free dimension selection for faster vector search: 1,536 to 64 dims, 95% top-k overlap",
   },
 ]
@@ -32,12 +38,12 @@ const education = [
   {
     degree: "m.s. data science",
     school: "university of washington",
-    period: "sep 2025 – mar 2027",
+    period: "sep 2025 - mar 2027",
   },
   {
     degree: "b.a. mathematics",
     school: "university of washington",
-    period: "sep 2019 – mar 2025",
+    period: "sep 2019 - mar 2025",
   },
 ]
 
