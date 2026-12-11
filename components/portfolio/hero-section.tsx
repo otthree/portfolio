@@ -24,7 +24,7 @@ export function HeroSection() {
       <h1>Dae Hyun Lee</h1>
 
       <p className="muted mt-3 mb-0">
-        UW MSDS &rsquo;27 | RA @ Roy Lab
+        UW MSDS &rsquo;27 | Student Fellow @ Databricks
       </p>
 
       <p className="mt-6 mb-6">

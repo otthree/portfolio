@@ -11,7 +11,7 @@ const experience: Experience[] = [
     role: "student fellow",
     org: "databricks",
     period: "may 2026 - present",
-    note: "1 of 39 selected from 5,000+ applicants",
+    note: "1 of 39 selected from 5,000+ applicants; presented terracast at the data + ai summit",
     link: "https://www.databricks.com/blog/announcing-databricks-student-fellows",
   },
   {
