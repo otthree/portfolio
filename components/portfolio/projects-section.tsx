@@ -5,8 +5,8 @@ interface Project {
 
 const projects: Project[] = [
   {
-    title: "Darin, iOS Baby Care App with LLM-powered Tracking",
-    link: "https://github.com/otthree/k-nanny",
+    title: "Darin, Voice-first Baby Care Tracker",
+    link: "https://testflight.apple.com/join/MmKQwX1b",
   },
   {
     title: "Who Bears the Cost, Analysis of US Healthcare Data Breaches",

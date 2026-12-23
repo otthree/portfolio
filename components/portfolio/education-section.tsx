@@ -17,14 +17,14 @@ const experience: Experience[] = [
   {
     role: "ai engineering intern",
     org: "seal, university of washington",
-    period: "sep 2026 - nov 2026",
+    period: "sep 2026 - dec 2026",
     note: "ml exploration and documentation standards for a seattle free-food event data pipeline",
   },
   {
     role: "research assistant",
     org: "roy lab, university of washington",
     period: "oct 2025 - nov 2026",
-    note: "improving segmentation and classification performance with deep learning on neuroimaging",
+    note: "fixed patient-level leakage in published 3d cnn baselines; harmonized 18,825 mri scans across adni, nacc, and oasis-3",
   },
   {
     role: "research intern",
